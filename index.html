@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo GitHub Pages</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Xin chào GitHub 👋</h1>
+    <p id="subtitle">Đây là project HTML/CSS/JS cơ bản.</p>
+  </header>
+
+  <main class="container card">
+    <h2>Bộ đếm</h2>
+    <p class="count" id="count">0</p>
+
+    <div class="actions">
+      <button id="btnMinus" type="button">-1</button>
+      <button id="btnReset" type="button">Reset</button>
+      <button id="btnPlus" type="button">+1</button>
+    </div>
+
+    <hr />
+
+    <h2>Todo mini</h2>
+    <form id="todoForm" class="todo">
+      <input id="todoInput" type="text" placeholder="Nhập việc cần làm..." autocomplete="off" />
+      <button type="submit">Thêm</button>
+    </form>
+
+    <ul id="todoList" class="list"></ul>
+  </main>
+
+  <footer class="container footer">
+    <small>© <span id="year"></span> - Made with ❤️</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
